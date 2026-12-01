@@ -2,15 +2,37 @@
 // (read with `pick` from src/i18n); `current` marks the role held today.
 export const experience = [
   {
+    company: 'MiBanco',
+    role: {
+      en: 'Artificial Intelligence Operations (AIOps)',
+      es: 'Subgerente de Ingeniería de IA (AIOps)',
+    },
+    period: { en: 'Nov 2026 — Present', es: 'Nov 2026 — Actualidad' },
+    location: { en: 'Lima, PE', es: 'Lima, PE' },
+    start: '2026-11',
+    current: true,
+    bullets: {
+      en: [
+        "Automate operations for MiBanco's agentic WhatsApp assistant, built on AWS Bedrock with Strands Agents, Knowledge Bases and custom tools, including automatic redeploys.",
+        'Build GitHub Actions quality gates that test every chatbot release before production, and extend AgentSight, the agent-evaluation platform, across backend, frontend and CI/CD.',
+        'Drive infrastructure cost reduction and process improvements for the platform.',
+      ],
+      es: [
+        'Automatizo la operación del asistente agéntico de MiBanco en WhatsApp, construido en AWS Bedrock con Strands Agents, Knowledge Bases y tools propias, incluidos los redeploys automáticos.',
+        'Construyo quality gates en GitHub Actions que prueban cada versión del chatbot antes de producción, y evoluciono AgentSight, la plataforma de evaluación del agente, en backend, frontend y CI/CD.',
+        'Impulso la reducción de costos de infraestructura y la mejora de procesos de la plataforma.',
+      ],
+    },
+  },
+  {
     company: 'Seidor Analytics',
     role: {
       en: 'Senior Machine Learning Engineer — Consultant',
       es: 'Senior Machine Learning Engineer — Consultor',
     },
-    period: { en: 'Jun 2025 — Present', es: 'Jun 2025 — Actualidad' },
+    period: { en: 'Jun 2025 — Nov 2026', es: 'Jun 2025 — Nov 2026' },
     location: { en: 'Lima, PE (Hybrid)', es: 'Lima, PE (Híbrido)' },
     start: '2025-06',
-    current: true,
     bullets: {
       en: [
         'Designed scalable data platforms and end-to-end ML systems for beverage-industry clients across LATAM (Koandina, Bodegas La Negrita, Arca Continental, Industrias San Miguel).',
