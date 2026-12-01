@@ -352,14 +352,14 @@ const codeStrings = JSON.stringify({ role: t('hero.codeRole'), build: t('hero.co
 <script>
   const strings = JSON.parse(document.getElementById('hero-card-code')?.dataset.strings ?? '{}');
   const CODE = [
-    [['from', 'kw'], [' ', ''], ['fastapi', 'mod'], [' ', ''], ['import', 'kw'], [' ', ''], ['FastAPI', 'cls']],
+    [['from', 'kw'], [' ', ''], ['strands', 'mod'], [' ', ''], ['import', 'kw'], [' ', ''], ['Agent', 'cls']],
     [['import', 'kw'], [' ', ''], ['torch', 'mod']],
     [],
-    [['class', 'kw'], [' ', ''], ['MLEngineer', 'cls'], [':', '']],
+    [['class', 'kw'], [' ', ''], ['AIEngineer', 'cls'], [':', '']],
     [['    ', ''], ['def', 'kw'], [' ', ''], ['__init__', 'cls'], ['(', ''], ['self', 'kw'], ['):', '']],
     [['        ', ''], ['self', 'kw'], ['.name = ', ''], ['"Cristhian Wiki"', 'str']],
     [['        ', ''], ['self', 'kw'], ['.role = ', ''], [`"${strings.role}"`, 'str']],
-    [['        ', ''], ['self', 'kw'], ['.stack = [', ''], ['"PyTorch"', 'str'], [', ', ''], ['"FastAPI"', 'str'], [', ', ''], ['"AWS"', 'str'], [']', '']],
+    [['        ', ''], ['self', 'kw'], ['.stack = [', ''], ['"PyTorch"', 'str'], [', ', ''], ['"Bedrock"', 'str'], [', ', ''], ['"AWS"', 'str'], [']', '']],
     [],
     [['    ', ''], ['def', 'kw'], [' ', ''], ['build', 'cls'], ['(', ''], ['self', 'kw'], ['):', '']],
     [['        ', ''], ['return', 'kw'], [' ', ''], [`"${strings.build}"`, 'str']],

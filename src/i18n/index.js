@@ -41,9 +41,9 @@ export const useTranslations = lang => key => ui[lang]?.[key] ?? ui.en[key] ?? k
 
 export const ui = {
   en: {
-    'meta.title': 'Cristhian Wiki — Machine Learning Engineer',
+    'meta.title': 'Cristhian Wiki — ML & AI Engineer',
     'meta.description':
-      'Cristhian Wiki — Creative ML engineer who loves PyTorch and modern deep learning technologies.',
+      'Cristhian Wiki — ML & AI engineer who takes deep learning models and AI agents to production. PyTorch lover.',
     'meta.rss': 'Cristhian Wiki — Blog',
 
     'nav.about': 'About',
@@ -63,24 +63,24 @@ export const ui = {
 
     'hero.hello': "Hello, I'm",
     'hero.bio':
-      'Self-taught ML engineer from Peru, shipping deep learning systems from research to production — next up, grad school in deep learning and neuroscience.',
+      'Self-taught ML and AI engineer from Peru. I take deep learning models and AI agents from research to production, and keep them running. Next up, grad school in deep learning and neuroscience.',
     'hero.resume': 'Download Resume',
     'hero.projects': 'View Projects',
-    'hero.phrase1': 'Machine Learning Engineer',
+    'hero.phrase1': 'ML & AI Engineer',
     'hero.phrase2': 'PyTorch lover ❤',
-    'hero.out1': 'FastAPI APIs',
-    'hero.out2': 'ML models trained',
-    'hero.out3': 'AWS deployment',
+    'hero.out1': 'ML models trained',
+    'hero.out2': 'AI agents deployed',
+    'hero.out3': 'CI/CD on AWS',
     'hero.out4': 'Production ready',
-    'hero.codeRole': 'Machine Learning Engineer',
-    'hero.codeBuild': 'production ML systems',
+    'hero.codeRole': 'ML & AI Engineer',
+    'hero.codeBuild': 'production ML & AI systems',
     'hero.status': 'Status:',
-    'hero.statusValue': 'Shipping ML systems in production',
+    'hero.statusValue': 'Running AI agents in production',
 
     'about.eyebrow': 'About',
     'about.title': 'A bit about <em>me.</em>',
     'about.p1':
-      "Hi, I'm Cristhian Wiki, a passionate machine learning engineer and self-taught researcher from Peru. I am a PyTorch lover, very interested in the creation of novel neural network architectures (SOA), as well as their rapid implementation and accessibility (using MLOps tools).",
+      "Hi, I'm Cristhian Wiki, a machine learning and AI engineer and self-taught researcher from Peru. I am a PyTorch lover, very interested in creating novel neural network architectures (state of the art), and in taking models and AI agents to production and keeping them running with MLOps and AIOps practices.",
     'about.p2':
       "My goal as a human being is to be able to change the world and make it a better place (using deep learning and lots of creativity). I love a good challenge, and I'm planning to pursue a Master's or PhD next, focused on deep learning and neuroscience.",
     'about.p3':
@@ -152,7 +152,7 @@ export const ui = {
     'post.onThisPage': 'On this page',
     'post.writtenBy': 'Written by',
     'post.bio':
-      'Senior Machine Learning Engineer. I write about the models I build, the bugs that cost me a weekend, and whatever I am currently learning the hard way.',
+      'ML & AI Engineer. I write about the models and agents I build, the bugs that cost me a weekend, and whatever I am currently learning the hard way.',
     'post.getInTouch': 'Get in touch',
     'post.morePosts': 'More posts',
     'post.previous': '← Previous',
@@ -172,9 +172,9 @@ export const ui = {
   },
 
   es: {
-    'meta.title': 'Cristhian Wiki — Ingeniero de Machine Learning',
+    'meta.title': 'Cristhian Wiki — Ingeniero de ML e IA',
     'meta.description':
-      'Cristhian Wiki — Ingeniero de ML creativo, fan de PyTorch y de las tecnologías modernas de deep learning.',
+      'Cristhian Wiki — Ingeniero de ML e IA que lleva modelos de deep learning y agentes de IA a producción. Fan de PyTorch.',
     'meta.rss': 'Cristhian Wiki — Blog (español)',
 
     'nav.about': 'Sobre mí',
@@ -194,24 +194,24 @@ export const ui = {
 
     'hero.hello': 'Hola, soy',
     'hero.bio':
-      'Ingeniero de ML autodidacta de Perú. Llevo sistemas de deep learning de la investigación a producción, y lo siguiente es un posgrado en deep learning y neurociencia.',
+      'Ingeniero de ML e IA autodidacta de Perú. Llevo modelos de deep learning y agentes de IA de la investigación a producción, y los mantengo operando. Lo siguiente es un posgrado en deep learning y neurociencia.',
     'hero.resume': 'Descargar CV',
     'hero.projects': 'Ver proyectos',
-    'hero.phrase1': 'Ingeniero de Machine Learning',
+    'hero.phrase1': 'Ingeniero de ML e IA',
     'hero.phrase2': 'Fan de PyTorch ❤',
-    'hero.out1': 'APIs con FastAPI',
-    'hero.out2': 'Modelos de ML entrenados',
-    'hero.out3': 'Despliegue en AWS',
+    'hero.out1': 'Modelos de ML entrenados',
+    'hero.out2': 'Agentes de IA desplegados',
+    'hero.out3': 'CI/CD en AWS',
     'hero.out4': 'Listo para producción',
-    'hero.codeRole': 'Ingeniero de Machine Learning',
-    'hero.codeBuild': 'sistemas de ML en producción',
+    'hero.codeRole': 'Ingeniero de ML e IA',
+    'hero.codeBuild': 'sistemas de ML e IA en producción',
     'hero.status': 'Estado:',
-    'hero.statusValue': 'Llevando sistemas de ML a producción',
+    'hero.statusValue': 'Operando agentes de IA en producción',
 
     'about.eyebrow': 'Sobre mí',
     'about.title': 'Un poco sobre <em>mí.</em>',
     'about.p1':
-      'Hola, soy Cristhian Wiki, ingeniero de machine learning e investigador autodidacta de Perú. Soy fan de PyTorch y me interesa mucho crear arquitecturas de redes neuronales novedosas (estado del arte), además de implementarlas rápido y hacerlas accesibles con herramientas de MLOps.',
+      'Hola, soy Cristhian Wiki, ingeniero de machine learning e IA e investigador autodidacta de Perú. Soy fan de PyTorch y me interesa mucho crear arquitecturas de redes neuronales novedosas (estado del arte), además de llevar modelos y agentes de IA a producción y mantenerlos operando con prácticas de MLOps y AIOps.',
     'about.p2':
       'Mi meta como persona es poder cambiar el mundo y hacerlo un lugar mejor, con deep learning y mucha creatividad. Me encantan los retos, y lo siguiente en mis planes es una maestría o un doctorado enfocado en deep learning y neurociencia.',
     'about.p3':
@@ -283,7 +283,7 @@ export const ui = {
     'post.onThisPage': 'En esta página',
     'post.writtenBy': 'Escrito por',
     'post.bio':
-      'Senior Machine Learning Engineer. Escribo sobre los modelos que construyo, los bugs que me costaron un fin de semana y lo que sea que esté aprendiendo a la mala.',
+      'Ingeniero de ML e IA. Escribo sobre los modelos y agentes que construyo, los bugs que me costaron un fin de semana y lo que sea que esté aprendiendo a la mala.',
     'post.getInTouch': 'Contáctame',
     'post.morePosts': 'Más artículos',
     'post.previous': '← Anterior',

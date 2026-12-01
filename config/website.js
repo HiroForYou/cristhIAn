@@ -1,8 +1,8 @@
 const meta = {
   // Metadata
-  siteTitle: 'Cristhian Wiki - Machine Learning Engineer',
+  siteTitle: 'Cristhian Wiki - ML & AI Engineer',
   siteDescription:
-    'Cristhian Wiki - Creative ML enginner who loves pytorch and modern deep learning technologies.',
+    'Cristhian Wiki - ML & AI engineer who takes deep learning models and AI agents to production.',
   siteTitleAlt: 'Cristhian Wiki',
   siteShortName: 'cristhIAn',
   siteUrl: 'https://www.cristhianwiki.com/', // No trailing slash!

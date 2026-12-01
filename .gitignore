@@ -1,6 +1,7 @@
 # build output
 dist/
 .astro/
+build-check.log
 
 # dependencies
 node_modules/
